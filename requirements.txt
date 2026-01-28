@@ -1,0 +1,9 @@
+nltk
+spacy
+scikit-learn
+pandas
+numpy
+PyPDF2
+streamlit
+pdfminer.six
+
